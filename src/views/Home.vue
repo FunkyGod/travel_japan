@@ -86,7 +86,7 @@ const recommendedRoutes = computed(() => {
 
     <section class="weekly-brief" aria-label="本周日本旅行更新">
       <div class="weekly-brief-head">
-        <p class="section-kicker">TRAVEL BRIEFING · 2026-11-08</p>
+        <p class="section-kicker">TRAVEL BRIEFING · 2026-11-15</p>
         <h2>现在会影响出行的 3 件事</h2>
         <router-link to="/updates" class="weekly-brief-more">看完整更新 →</router-link>
       </div>
@@ -171,7 +171,7 @@ const recommendedRoutes = computed(() => {
     </section>
 
     <section class="section">
-      <SectionHead kicker="Top 25" title="日本最值得做的 25 件事" description="点一下就能跳到你关心的攻略路线。" />
+      <SectionHead :kicker="`Top ${topItems.length}`" :title="`日本最值得做的 ${topItems.length} 件事`" description="点一下就能跳到你关心的攻略路线。" />
       <div class="top-grid">
         <component
           :is="item.target ? 'router-link' : 'div'"
